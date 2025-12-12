@@ -1,0 +1,177 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to bottom, #0077b6, #00b4d8, #90e0ef);
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+  position: relative;
+}
+
+body::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle at 50% 20%, rgba(255,255,255,0.1), transparent 70%),
+              radial-gradient(circle at 30% 80%, rgba(255,255,255,0.1), transparent 70%);
+  animation: waves 12s linear infinite;
+  z-index: 0;
+}
+
+@keyframes waves {
+  0% { transform: translate(0,0) rotate(0deg); }
+  100% { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+header, footer {
+  text-align: center;
+  padding: 1rem;
+  z-index: 1;
+  position: relative;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+  text-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
+
+#controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin: 1rem;
+  z-index: 1;
+  position: relative;
+}
+
+#controls input, #controls button {
+  padding: 0.5rem;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+}
+
+#controls input {
+  width: 180px;
+}
+
+#addBtn {
+  background-color: #023e8a;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#addBtn:hover {
+  background-color: #0077b6;
+}
+
+#list {
+  background: rgba(255,255,255,0.1);
+  border-radius: 10px;
+  margin: 0 auto;
+  padding: 1rem;
+  width: 85%;
+  max-width: 700px;
+  backdrop-filter: blur(5px);
+  z-index: 1;
+  position: relative;
+}
+
+.instructor {
+  background: rgba(255,255,255,0.15);
+  padding: 0.8rem;
+  margin: 0.5rem 0;
+  border-radius: 8px;
+}
+
+.instructor-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.instructor button {
+  margin-left: 5px;
+}
+
+button.delete {
+  background: #ef476f;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  padding: 0.3rem 0.6rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button.delete:hover {
+  background: #d90429;
+}
+
+button.view, button.add-student {
+  background: #00b4d8;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  padding: 0.3rem 0.6rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button.view:hover, button.add-student:hover {
+  background: #0096c7;
+}
+
+.students {
+  margin-top: 0.5rem;
+  background: rgba(255,255,255,0.1);
+  padding: 0.5rem;
+  border-radius: 6px;
+}
+
+.student {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255,255,255,0.2);
+  padding: 0.3rem 0.5rem;
+  border-radius: 4px;
+  margin: 0.2rem 0;
+}
+
+.add-student-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin-top: 0.5rem;
+}
+
+.add-student-form input,
+.add-student-form select {
+  padding: 0.3rem;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+}
+
+.print-report {
+  margin-top: 0.8rem;
+  background: #0077b6;
+  border: none;
+  color: #fff;
+  border-radius: 5px;
+  padding: 0.3rem 0.6rem;
+  cursor: pointer;
+}
+
+.print-report:hover {
+  background: #00b4d8;
+}
